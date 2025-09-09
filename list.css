@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: whitesmoke;
+  padding: 20px;
+}
+
+
+/* Box principale */
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;              /* large sur mobile */
+  max-width: 600px;        /* limite sur grand écran */
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0;
+  
+}
+#name{
+    color: lightskyblue;
+    font-style: italic;
+    font-style: bold;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+h1 {
+  color: lightskyblue;
+  text-align: center;
+}
+
+/* Ajout de tâche */
+.ajout {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.ajout textarea {
+  flex: 1;                 /* prend tout l'espace dispo */
+  min-height: 40px;
+  border-radius: 20px;
+  outline: none;
+  padding: 10px 15px;
+  font-size: 15px;
+  border: 2px solid lightskyblue;
+  color: lightskyblue;
+  resize: vertical;
+}
+
+.ajout button {
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 5px 15px;
+  border: none;
+  background-color: lightskyblue;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.ajout button:hover {
+  transform: scale(1.1);
+}
+
+/* Container liste */
+.container {
+  width: 90%;
+  max-width: 600px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+#cont {
+  min-height: 200px;
+  border-radius: 20px;
+  background-color: lightskyblue;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(220, 219, 219, 0.2);
+}
+
+#cont p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+/* 🔹 Responsive corrections */
+@media (max-width: 600px) {
+  .ajout {
+    flex-direction: column; /* bouton passe en dessous du champ */
+  }
+
+  .ajout textarea {
+    width: 100%;
+  }
+
+  .ajout button {
+    width: 100%;
+    font-size: 20px;
+  }
+}
+.li{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    width: 100%;
+    gap: 10px;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    color: skyblue;
+    margin: 10px 0;
+}
+.delete{
+    font-size: 27px;
+    border: none;
+    background-color: transparent;
+    height: auto;
+    width: auto;
+    cursor: pointer;
+     transition: transform 0.3s;
+}
+.delete:hover{
+    transform: scale(1.1);
+}
+
+#theme-light{
+    height: auto;
+    width: auto;
+    padding: 10px 20px;
+    background-color: lightskyblue;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    cursor: pointer;
+       font-size: 16px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    display: none;
+    transition: transform 0.3s;
+}
+#theme-light:hover{
+    transform: scale(1.1);
+}
+#theme-light i{
+    font-size: 20px;
+    color: gold;
+    margin: 0 5px;
+}
+
+#theme-dark{
+    height: auto;
+    width: auto;
+    padding: 10px 20px;
+    background-color: rgb(237, 232, 232);
+    border-radius: 20px;
+    border: 2px solid lightskyblue;
+    color: lightskyblue;
+    cursor: pointer;
+       font-size: 16px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: transform 0.3s;
+    margin: 5px 0;
+    
+}
+#theme-dark :hover{
+    transform: scale(1.1);
+}
+#theme-dark i{
+    font-size: 20px;
+    color: rgb(2, 2, 2);
+    margin: 0 5px;
+}
